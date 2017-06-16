@@ -14,3 +14,4 @@ Welcome to the slackware wiki!<br>
 install *.txz packages
 <br>
 #installpkg fltk-1.3.3-i586-2.txz
+#wget ftp://ftp.arm.slackware.com/slackware/slackware-14.2/extra/tigervnc/*
